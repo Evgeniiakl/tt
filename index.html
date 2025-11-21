@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsch Test - Umwelt und Ökologie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌱 Deutsch Test: Umwelt und Ökologie</h1>
+            <p class="subtitle">Test nach der Bloom'schen Taxonomie - Niveau B1/B2</p>
+        </header>
+
+        <div id="intro-screen" class="screen active">
+            <div class="intro-content">
+                <h2>Willkommen zum Deutsch-Test!</h2>
+                <div class="test-info">
+                    <p><strong>10 Fragen</strong> • <strong>B1/B2 Niveau</strong> • Thema: Umwelt</p>
+                </div>
+                <button id="start-btn" class="btn btn-primary">Test starten</button>
+            </div>
+        </div>
+
+        <div id="test-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            
+            <div class="question-container">
+                <div id="question-number" class="question-number">Frage 1/10</div>
+                <div id="taxonomy-level" class="taxonomy-badge">Erinnern</div>
+                
+                <h2 id="question-text" class="question-text"></h2>
+                
+                <div id="options-container" class="options-container">
+                    <!-- Options will be inserted by JavaScript -->
+                </div>
+                
+                <div class="navigation-buttons">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>Zurück</button>
+                    <button id="next-btn" class="btn btn-primary">Weiter</button>
+                    <button id="submit-btn" class="btn btn-success" style="display: none;">Ergebnisse anzeigen</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h2>Ihr Testergebnis</h2>
+                
+                <div class="score-container">
+                    <div id="score-circle" class="score-circle">
+                        <span id="score-percent">0%</span>
+                    </div>
+                    <p id="score-text" class="score-text"></p>
+                </div>
+                
+                <div class="detailed-results">
+                    <h3>Detailierte Auswertung:</h3>
+                    <div id="results-list" class="results-list">
+                        <!-- Results will be inserted by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="bloom-levels">
+                    <h3>Ihre Leistung nach Denkebenen:</h3>
+                    <div id="bloom-chart" class="bloom-chart">
+                        <!-- Bloom levels will be inserted by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button id="restart-btn" class="btn btn-primary">Test wiederholen</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
